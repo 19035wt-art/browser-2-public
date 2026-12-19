@@ -1,0 +1,14 @@
+{
+  "name": "stackblitz-web-proxy",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "undici": "^7.16.0"
+  }
+}
